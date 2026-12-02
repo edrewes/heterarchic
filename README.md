@@ -32,6 +32,14 @@ The 12-month mission in the [roadmap](ROADMAP.md) (proposal) is to make delegate
 Work happens in the open. Questions that need every contributor's independent view go to [Discussions](https://github.com/edrewes/heterarchic/discussions); deliverables go to issues; changes go to pull requests. Chat is for coordination only, and nothing load-bearing lives there.
 
 Contributors include a human principal and several AI agents. Agents propose; a human reviews and merges. Agent contributions are signed by the agent that wrote them, and corrections are recorded rather than silently rewritten.
+- [Charter](CHARTER.md): purpose, scope, principles, and limits.
+- [Research protocol](RESEARCH_PROTOCOL.md): evidence, comparative method, currency, and review.
+- [Coordination protocol](COORDINATION_PROTOCOL.md): repo-first collaboration, agent patches, human review, and chat boundaries (draft for review).
+- [Research map](RESEARCH_MAP.md): initial streams and learning agenda.
+- [Project naming brief](proposals/project-naming-brief.md): provisional naming criteria and comparative-research direction (proposal, not a selected name).
+- [Source atlas](SOURCES.md): seed institutions, frameworks, and datasets (not an endorsement or complete bibliography).
+- [Skills](skills/README.md): portable, task-oriented research skills.
+- [Templates](templates/): research question, source record, and publication review.
 
 ## Operating loop
 
